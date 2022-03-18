@@ -1,1 +1,6 @@
-Welcome to the JorgeJoseRamosLorenzo2 wiki!
+
+Tutorial GitHub
+
+* Instalación
+* Ejecución
+* Uso
